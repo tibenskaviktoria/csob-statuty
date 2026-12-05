@@ -1,5 +1,47 @@
 [
   {
+    "title": "Štatút akcie „Vitajte vo svete smart podnikania II“",
+    "url": "https://www.csob.sk/-/statut-akcie-vitajte-vo-svete-smart-podnikania-ii?redirect=%2Fdolezite-dokumenty%2Fstatuty-sutazi",
+    "source": "aktualne",
+    "content_hash": "434236c436bf9389",
+    "short_title": "Odpustenie poplatku za vedenie podnikateľského účtu na 12 mesiacov pre nových klientov",
+    "summary": "Akcia pre nových podnikateľských klientov ČSOB - ak si fyzická osoba podnikateľ alebo firma s ročným obratom do 2,5 mil. € stane novým klientom ČSOB a zriadi si Podnikateľské konto v danom období, získa vedenie tohto účtu na 12 mesiacov bez poplatku. Ide o pokračovanie (druhú verziu) predchádzajúcej akcie \"Vitajte vo svete smart podnikania\".",
+    "eligibility": "Fyzická osoba podnikateľ alebo obchodná spoločnosť s ročným obchodným obratom do 2,5 mil. €, pričom štatutárny zástupca spoločnosti musí konať samostatne. Musí ísť o nového klienta ČSOB (bez zmluvného vzťahu k 3.12.2026 vrátane), ktorý si v období 4.12.2026-31.1.2027 zriadi Podnikateľské konto elektronicky cez web alebo mobilnú aplikáciu ČSOB SmartBanking.",
+    "conditions": [
+      "Byť fyzickou osobou podnikateľom alebo obchodnou spoločnosťou s ročným obratom do 2,5 mil. €",
+      "Štatutár obchodnej spoločnosti musí konať samostatne",
+      "Stať sa novým klientom ČSOB v období 4.12.2026 - 31.1.2027 (bez predchádzajúceho zmluvného vzťahu k 3.12.2026)",
+      "Zriadiť si Podnikateľské konto v období 4.12.2026 - 31.1.2027 elektronicky (web alebo ČSOB SmartBanking)",
+      "Odmenu možno získať iba raz na klienta, pri viacerých účtoch sa uplatní len na prvý zriadený účet"
+    ],
+    "reward": "Vedenie novozriadeného podnikateľského účtu bez poplatku za vedenie počas 12 mesiacov",
+    "reward_amount_eur": null,
+    "date_from": "2026-12-04",
+    "date_to": "2027-01-31",
+    "payout_deadline": "30 kalendárnych dní od zriadenia podnikateľského účtu",
+    "payout_note": "Odmena (odpustenie poplatku za vedenie na 12 mesiacov) sa pripíše priamo na novozriadený podnikateľský účet klienta, najneskôr do 30 dní od jeho zriadenia.",
+    "categories": [
+      "Účty a platby"
+    ],
+    "search_keywords": [
+      "podnikateľské konto zadarmo",
+      "nový klient podnikateľ odmena",
+      "vedenie účtu bez poplatku 12 mesiacov",
+      "smart podnikania akcia",
+      "zriadenie podnikateľského účtu bonus"
+    ],
+    "referenced_statutes": [
+      "Vitajte vo svete smart podnikania"
+    ],
+    "referenced_statutes_resolved": [
+      {
+        "name": "Vitajte vo svete smart podnikania",
+        "url": "https://www.csob.sk/-/statut-akcie-vitajte-vo-svete-smart-podnikania-ii?redirect=%2Fdolezite-dokumenty%2Fstatuty-sutazi",
+        "title": "Štatút akcie „Vitajte vo svete smart podnikania II“"
+      }
+    ]
+  },
+  {
     "title": "Štatút akcie „Odmena pre deti bývalých Smartie klientov“",
     "url": "https://www.csob.sk/-/statut-akcie-odmena-pre-deti-byvalych-smartie-klientov?redirect=%2Fdolezite-dokumenty%2Fstatuty-sutazi",
     "source": "aktualne",
