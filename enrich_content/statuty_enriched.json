@@ -1,5 +1,40 @@
 [
   {
+    "title": "Štatút akcie \"Benefit k životnému poisteniu Vital online - e-book\"",
+    "url": "https://www.csob.sk/-/statut-akcie-benefit-k-zivotnemu-poisteniu-vital-online-e-book?redirect=%2Fdolezite-dokumenty%2Fstatuty-sutazi",
+    "source": "aktualne",
+    "content_hash": "db78cf61440b64c2",
+    "short_title": "E-book zdarma pri uzatvorení životného poistenia Vital online",
+    "summary": "Akcia odmeňuje klientov, ktorí si cez web csob.sk alebo ČSOB SmartBanking uzatvoria životné poistenie Vital, e-bookom s receptami na dlhovekosť od MUDr. Borisa Bajera. Podmienkou je minimálne poistné 25€/mesačne (dospelý variant) alebo 15€/mesačne (detský variant) a úhrada aspoň dvoch po sebe nasledujúcich splátok poistného, pričom poistenie musí byť v čase vyhodnotenia aktívne.",
+    "eligibility": "Fyzické osoby - poistníci, ktorí si počas trvania akcie uzatvoria Vital životné poistenie cez www.csob.sk alebo cez ČSOB SmartBanking. Pri osobách mladších ako 18 rokov je potrebná účasť/konanie zákonného zástupcu.",
+    "conditions": [
+      "Uzatvoriť Vital životné poistenie cez www.csob.sk alebo ČSOB SmartBanking v období trvania akcie",
+      "Minimálne poistné 25€/mesačne pri dospelom variante alebo 15€/mesačne pri detskom variante",
+      "Uhradiť minimálne dve po sebe nasledujúce splátky poistného na účet Poisťovne",
+      "Poistenie musí byť aktívne v čase vyhodnotenia podmienok",
+      "Jeden poistník má nárok len na jednu odmenu bez ohľadu na počet uzatvorených zmlúv"
+    ],
+    "reward": "E-book \"100 receptov dlhovekosti\" od MUDr. Borisa Bajera, PhD. v hodnote 19,90 EUR s DPH (pre dospelý aj detský variant poistenia)",
+    "reward_amount_eur": 19.9,
+    "date_from": "2027-01-01",
+    "date_to": "2027-06-30",
+    "payout_deadline": "2027-09-30",
+    "payout_note": "Vyhodnotenie splnenia podmienok prebieha mesačne spätne od začiatku akcie - prvé vyhodnotenie k 01.03.2027, posledné k 30.09.2027. Odmena (unikátny kód zaslaný e-mailom) sa posiela každý mesiac, najneskôr do konca nasledujúceho mesiaca, v ktorom klient splnil podmienky. Unikátny kód je platný do 31.08.2027.",
+    "categories": [
+      "Poistenie"
+    ],
+    "search_keywords": [
+      "e-book k poisteniu",
+      "Vital poistenie darček",
+      "životné poistenie online bonus",
+      "100 receptov dlhovekosti",
+      "benefit k poisteniu Vital",
+      "darček za uzatvorenie poistenia"
+    ],
+    "referenced_statutes": [],
+    "referenced_statutes_resolved": []
+  },
+  {
     "title": "Štatút akcie „Vitajte vo svete smart podnikania II“",
     "url": "https://www.csob.sk/-/statut-akcie-vitajte-vo-svete-smart-podnikania-ii?redirect=%2Fdolezite-dokumenty%2Fstatuty-sutazi",
     "source": "aktualne",
@@ -3966,41 +4001,27 @@
     "title": "Štatút akcie „Vidíme priestor pre inovácie vo vašom bývaní“",
     "url": "https://www.csob.sk/-/statut-akcie-vidime-priestor-pre-inovacie-vo-vasom-byvani-1?redirect=%2Fdolezite-dokumenty%2Fstatuty-sutazi",
     "source": "aktualne",
-    "short_title": "Znížená úroková sadzba na spotrebiteľský úver na energetické a ekologické investície",
-    "summary": "ČSOB ponúka spotrebiteľský úver so zníženou úrokovou sadzbou 5,99% p.a. pre klientov, ktorí si vezmú úver na financovanie energetických úspor, obnoviteľných energií, ekologických dopravných prostriedkov alebo iných investícií do udržateľnosti svojho bývania. Podmienkou je, že úver si uzavrú v určitom termíne, načerpajú ho a v krátkej lehote preukážu faktúrami, že finančné prostriedky skutočne použili na schválené produkty.",
-    "eligibility": "Klient ČSOB, ktorý si uzavrie spotrebiteľský úver v požadovanom termíne a načerpá ho najneskôr do stanoveného dátumu",
+    "content_hash": "ab7ec7a013de7740",
+    "short_title": "Zníženie úroku na spotrebiteľskom úvere pri \"zelenom\" bývaní",
+    "summary": "Akcia ČSOB pre klientov, ktorí si zoberú spotrebiteľský úver a použijú ho na financovanie vybraných produktov súvisiacich s bývaním (napr. zateplenie, obnoviteľné zdroje energie, ekologická doprava, nabíjacia stanica a i.). Pri splnení podmienok a doloženia dokladov o použití min. 80 % úveru na tieto účely ČSOB zníži úrokovú sadzbu úveru na 5,99 % p.a. Text obsahuje aj Dodatky č. 1-4, ktoré postupne menia a predlžujú termín, dokedy je potrebné zmluvu uzavrieť a úver načerpať: pôvodne do 30.6.2024, potom predĺžené do 31.12.2024 (Dodatok 1), do 31.12.2025 (Dodatok 2), zmluva od 1.1.2026 do 31.12.2026 (Dodatok 3) a napokon zmluva od 1.1.2027 do 31.12.2027 (Dodatok 4 - aktuálne platné znenie).",
+    "eligibility": "Klient, ktorý uzavrie s ČSOB Zmluvu o spotrebiteľskom úvere v aktuálne platnom období (podľa Dodatku č. 4: od 1.1.2027 do 31.12.2027 vrátane) a súčasne v tomto období načerpá úver.",
     "conditions": [
-      "Uzavretie zmluvy o spotrebiteľskom úvere s ČSOB v termíne od 1.1.2026 do 31.12.2026",
-      "Načerpanie úveru najneskôr do 31.12.2026",
-      "Použitie minimálne 80 % prostriedkov z úveru na schválené produkty a služby",
-      "Predloženie faktúr a dokladov o zaplatení do 6 mesiacov od načerpania úveru",
-      "Faktúry musia byť vystavené v EUR a obsahovať meno a priezvisko totožné s dlžníkom/spoludlžníkom",
-      "Dátum faktúry a dokladu o zaplatení musia byť rovnaké alebo neskoršie ako dátum uzavretia zmluvy"
+      "Uzavrieť Zmluvu o spotrebiteľskom úvere a načerpať úver v stanovenom termíne (aktuálne od 1.1.2027 do 31.12.2027 vrátane)",
+      "Prostriedky z úveru použiť na financovanie vybraných produktov: investície do nehnuteľnosti, zníženie spotreby energií (okná, dvere, vykurovanie, izolácia a pod.), obnoviteľné zdroje energie (solárne panely, tepelné čerpadlá, veterné turbíny a pod.), ekologické dopravné prostriedky (bicykel, kolobežka), nabíjacia stanica pre elektromobily",
+      "Do 6 mesiacov od načerpania úveru predložiť doklady (faktúra + doklad o zaplatení) preukazujúce použitie minimálne 80 % úveru na uvedené účely",
+      "Faktúra musí byť v EUR, znieť na meno dlžníka/spoludlžníka a byť vystavená v deň uzavretia zmluvy alebo neskôr",
+      "Pri viacerých faktúrach treba doložiť všetky naraz"
     ],
-    "reward": "Zníženie úrokovej sadzby na spotrebiteľskom úvere na 5,99% p.a.",
+    "reward": "Zníženie úrokovej sadzby spotrebiteľského úveru na 5,99 % p.a.",
     "reward_amount_eur": null,
-    "date_from": "2026-01-01",
-    "date_to": "2026-12-31",
+    "date_from": "2027-01-01",
+    "date_to": "2027-12-31",
     "payout_deadline": null,
-    "payout_note": "Zvýhodnenie (znížená úroková sadzba) bude ČSOB nastavené najneskôr do 30 dní od prijatia a posúdenia všetkých požadovaných dokladov. Nová úroková sadzba platí od momentu jej nastavenia.",
-    "search_keywords": [
-      "úver na energetické úspory",
-      "úver na solárne panely",
-      "úver na zlepšenie domu",
-      "úver na okná a dvere",
-      "úver na vykurovanie",
-      "úver na elektrické vozidlo",
-      "nižšia úroková sadzba",
-      "5,99 percent p.a.",
-      "udržateľnosť",
-      "zelené investície"
-    ],
+    "payout_note": "Nová znížená úroková sadzba 5,99 % p.a. bude nastavená najneskôr do 30 dní od prijatia a posúdenia všetkých požadovaných dokladov preukazujúcich použitie prostriedkov z úveru. Klient bude o nastavení a novej výške splátky informovaný cez Oznámenie o zmene k zmluve, doručené v SmartBankingu alebo internet bankingu MOJA ČSOB (časť Zmluvy a dokumenty).",
     "categories": [
       "Úvery a lízing"
     ],
-    "referenced_statutes": [],
-    "referenced_statutes_resolved": [],
-    "content_hash": "a263c9de4baf042c"
+    "referenced_statutes_resolved": []
   },
   {
     "title": "Štatút akcie „3 splátky sú doma. Vrátime vám ich.“",
