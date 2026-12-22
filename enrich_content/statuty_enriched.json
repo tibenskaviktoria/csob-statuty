@@ -1,5 +1,44 @@
 [
   {
+    "title": "Štatút akcie „Zmiešané fondy bez vstupných poplatkov“",
+    "url": "https://www.csob.sk/-/statut-akcie-zmiesane-fondy-bez-vstupnych-poplatkov?redirect=%2Fdolezite-dokumenty%2Fstatuty-sutazi",
+    "source": "aktualne",
+    "content_hash": "8ff09f0b6a55326b",
+    "short_title": "Zľava 100 % na vstupný poplatok pri investícii do zmiešaných fondov",
+    "summary": "Akcia ČSOB ponúka klientom so zmluvou o investovaní 100% zľavu zo vstupných poplatkov pri investovaní do 6 vybraných zmiešaných fondov, ak si v období 1.1.2027-31.3.2027 zriadia nový Investičný program (pravidelné investovanie) alebo zrealizujú jednorazovú investíciu. Zľava sa uplatní automaticky, netreba o ňu žiadať.",
+    "eligibility": "Klient - občan SR alebo iného členského štátu EÚ, ktorý má platnú Rámcovú zmluvu o investovaní s ČSOB",
+    "conditions": [
+      "Mať platnú Rámcovú zmluvu o investovaní s ČSOB",
+      "V období 1.1.2027-31.3.2027 zriadiť nový Investičný program (pravidelné investovanie) alebo zrealizovať jednorazovú investíciu",
+      "Investícia musí smerovať do jedného zo 6 vymenovaných zmiešaných fondov"
+    ],
+    "reward": "100 % zľava zo vstupných poplatkov pri investícii do vybraných zmiešaných fondov (ČSOB Balans 30, ČSOB Rast 55, ČSOB Dynamika 75 - v predaji až od 11.1.2027, ČSOB Fér Vyvážený, ČSOB Fér Rastový, Optimum Fund Enhanced Intelligence Global Allocation)",
+    "reward_amount_eur": null,
+    "date_from": "2027-01-01",
+    "date_to": "2027-03-31",
+    "payout_deadline": null,
+    "payout_note": "Zľava sa uplatňuje automaticky priamo pri realizácii investície vo vybraných fondoch, nie je potrebné žiadať o jej priznanie. Banka si vyhradzuje právo akciu kedykoľvek ukončiť aj bez osobitného oznámenia.",
+    "categories": [
+      "Investovanie"
+    ],
+    "search_keywords": [
+      "zľava na vstupný poplatok",
+      "fond bez poplatku",
+      "investičný program akcia",
+      "zmiešané fondy",
+      "ČSOB Balans 30",
+      "ČSOB Rast 55",
+      "ČSOB Dynamika 75",
+      "ČSOB Fér Vyvážený",
+      "ČSOB Fér Rastový",
+      "Optimum Fund",
+      "jednorazová investícia bonus",
+      "100% zľava vstupný poplatok fond"
+    ],
+    "referenced_statutes": [],
+    "referenced_statutes_resolved": []
+  },
+  {
     "title": "Štatút akcie \"Benefit k životnému poisteniu Vital online - e-book\"",
     "url": "https://www.csob.sk/-/statut-akcie-benefit-k-zivotnemu-poisteniu-vital-online-e-book?redirect=%2Fdolezite-dokumenty%2Fstatuty-sutazi",
     "source": "aktualne",
