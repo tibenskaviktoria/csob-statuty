@@ -896,37 +896,44 @@
     "title": "Štatút akcie: „Zľavnený vstup do letiskového salónika v sieti Priority Pass k zlatej debetnej karte Mastercard“",
     "url": "https://www.csob.sk/-/statut-akcie-zlavneny-vstup-do-letiskoveho-salonika-v-sieti-priority-pass-k-zlatej-debetnej-karte-mastercard?redirect=%2Fdolezite-dokumenty%2Fstatuty-sutazi",
     "source": "aktualne",
-    "short_title": "Zľavnený vstup do letiskového salónika Priority Pass k zlatej debetnej karte",
-    "summary": "Držitelia zlatej debetnej karty Mastercard Gold (hlavnej alebo dodatkovej) majú v období od 1.7.2026 do 31.12.2026 nárok na dva vstupy do ktoréhokoľvek letiskového salónika v sieti Priority Pass za zvýhodnený poplatok 15 EUR namiesto plnej ceny. Ďalšie vstupy nad rámec dvoch sú spoplatnené podľa zvýhodneného poplatku v Sadzobníku. Poplatok sa neplatí priamo na mieste, ale zaúčtuje sa dodatočne po doručení informácie od prevádzkovateľa salónika.",
-    "eligibility": "Fyzická osoba, klient ČSOB, ktorá je držiteľom hlavnej alebo dodatkovej debetnej karty Mastercard Gold počas trvania akcie.",
+    "content_hash": "c6fae0f963e855f2",
+    "short_title": "Predĺženie akcie zľavneného vstupu do Priority Pass salónikov pre zlatú debetnú kartu",
+    "summary": "Dodatok č. 1 predlžuje trvanie akcie \"Zľavnený vstup do letiskového salónika v sieti Priority Pass k zlatej debetnej karte Mastercard\" z pôvodného obdobia 1.7.2026-31.12.2026 na nové obdobie 1.1.2027-31.12.2027. Ostatné podmienky pôvodného štatútu zostávajú nezmenené. Akcia umožňuje držiteľom zlatej debetnej karty Mastercard Gold dva zľavnené vstupy (za 15 EUR namiesto plnej ceny) do ktoréhokoľvek letiskového salónika v sieti Priority Pass počas trvania akcie.",
+    "eligibility": "Fyzické osoby, ktoré sú klientmi ČSOB a sú držiteľmi hlavnej alebo dodatkovej debetnej karty Mastercard Gold počas celého trvania akcie.",
     "conditions": [
-      "Byť držiteľom hlavnej alebo dodatkovej debetnej karty Mastercard Gold",
-      "Vstup do salónika musí byť v sieti Priority Pass",
-      "Pri vstupe je potrebné vykonať autorizačnú transakciu kartou",
-      "Poplatok 15 EUR sa zaúčtuje dodatočne, spravidla nasledujúci mesiac po návšteve",
-      "Salóniky mimo siete Priority Pass sa hradia podľa bežného cenníka priamo na mieste"
+      "Byť držiteľom hlavnej alebo dodatkovej debetnej karty Mastercard Gold vydanej ČSOB",
+      "Kartou vykonať autorizačnú transakciu pri vstupe do salónika Priority Pass",
+      "Poplatok 15 EUR sa účtuje dodatočne, spravidla nasledujúci mesiac po návšteve",
+      "Mimo siete Priority Pass sa vstup hradí na mieste podľa cenníka daného salónika"
     ],
-    "reward": "Dva vstupy do letiskového salónika v sieti Priority Pass za zvýhodnený poplatok 15 EUR (namiesto plnej ceny)",
+    "reward": "Dva zľavnené vstupy s poplatkom 15 EUR do ktoréhokoľvek letiskového salónika v sieti Priority Pass. Ďalšie vstupy nad rámec dvoch sú spoplatnené podľa aktuálneho Sadzobníka ČSOB.",
     "reward_amount_eur": 15,
-    "date_from": "2026-07-01",
-    "date_to": "2026-12-31",
+    "date_from": "2027-01-01",
+    "date_to": "2027-12-31",
     "payout_deadline": null,
-    "payout_note": "Poplatok za vstup sa neplatí priamo na mieste, ale zaúčtuje sa dodatočne na účet klienta, spravidla najskôr nasledujúci mesiac po návšteve salónika, po doručení informácie od prevádzkovateľa salónika.",
+    "payout_note": "Poplatok za vstup sa neplatí priamo na mieste, ale zaúčtuje sa dodatočne na karte, spravidla najskôr nasledujúci mesiac po návšteve salónika, po doručení informácie od prevádzkovateľa salónika.",
     "categories": [
       "Karty"
     ],
     "search_keywords": [
       "Priority Pass",
       "letiskový salónik",
-      "zlatá karta",
+      "zlatá debetná karta",
       "Mastercard Gold",
       "zľavnený vstup na letisko",
-      "VIP salónik",
-      "zľava na letisko"
+      "salónik na letisku zľava",
+      "VIP salónik karta"
     ],
-    "referenced_statutes": [],
-    "referenced_statutes_resolved": [],
-    "content_hash": "a0cf0b8ffd717f5b"
+    "referenced_statutes": [
+      "Štatút akcie „Zľavnený vstup do letiskového salónika v sieti Priority Pass k zlatej debetnej karte Mastercard“ zo dňa 1.7.2026"
+    ],
+    "referenced_statutes_resolved": [
+      {
+        "name": "Štatút akcie „Zľavnený vstup do letiskového salónika v sieti Priority Pass k zlatej debetnej karte Mastercard“ zo dňa 1.7.2026",
+        "url": null,
+        "title": null
+      }
+    ]
   },
   {
     "title": "Štatút - ČSOB - „Zmiešané fondy bez vstupných poplatkov - Leto 2026“",
